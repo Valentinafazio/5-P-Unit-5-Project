@@ -1,8 +1,8 @@
 <!-- Unit 5 Project
 Requirements
-[  ] <div> and <span>
-[  ] border:, margin:, and padding: 
-[  ] Three Images
+[yes] <div> and <span>
+[yes] border:, margin:, and padding: 
+[] Three Images
 
 Select TWO Additional Features to Add  
 [ no ] Feature 1 - Flexbox
@@ -15,17 +15,75 @@ Select TWO Additional Features to Add
 
 <!DOCTYPE html>
 <html>
-
 <head>
   <title>Unit 5 Project</title>
   <meta charset="utf-8">
   <style>
+  .christmas {
+    color:rgb(192, 67, 92)
+  }
+  .invite {
+    color:rgb(16, 79, 43)
+  }
+  #info{
+      background-color:rgb(113, 161, 125)
+    }
+    body{
+      background-color:moccasin
+    }
+    .photo {
+      width: 200px;
+      margin: 20px;
+      border: 5px solid rgb(192, 73, 107);
+      padding: 10px;
+    }
+    #where {
+      color:rgb(192, 67, 92)
+    }
+    .loco {
+      color:rgb(16, 79, 43)
+   }
+    #when {
+      color:rgb(146, 91, 42)
+    }
+    #info {
+      color:rgb(217, 22, 103);
+    }
+   .loco{
+    background-color:rgb(113, 161, 125)
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+   }
+
+
 
   </style>
 </head>
 <body>
-
- 
+  <div id="info">
+  <h1 class="invite">You're Invited to...</h1>
+<h1><span class="christmas">A CHRISTMAS WONDERLAND</span></h1>
+ </div>
+ <img
+   src="https://thumbs.dreamstime.com/b/cute-christmas-gingerbread-bakery-shop-covered-snow-illustration-480679076.jpg"
+   alt="gingerbread house"
+   width="300"
+   class="photo"
+   >
+   <h1 id="where">Where?!</h1>
+   <h3 class="loco">Location: Gingerbread Bakery, 1224 N Rd, North Pole</h3>
+   <div class="loco">
+    <div class="filp-card-inner">
+ </div>
+<img
+    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqpOOOP7x5653ByYd_HT7a29AHjr8goK4dRN2kEdLmH7cN2cLIFbGCpwE&s=10"
+    alt="gingerbread girl"
+    width="250"
+    class="photo"
+    >
+   <h1 id="when">When & What Time?</h1>
+   <h3 id="info">December 25th, 2026 at 6:00 PM</h3>
 
 </body>
 </html>
